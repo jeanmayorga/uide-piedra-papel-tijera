@@ -22,3 +22,11 @@ El [diagrama de flujo](diagramas/flujo.md) sigue la secuencia de una ronda, desd
 | `computadora.py` | Elige una jugada al azar. |
 
 Usa `1` para piedra, `2` para papel, `3` para tijera o `0` para salir. Piedra gana a tijera, tijera gana a papel y papel gana a piedra. Si las jugadas coinciden, es un empate.
+
+## Versión final
+
+El bucle `while` vuelve al menú después de una ronda o de una entrada inválida. Las condiciones identifican cuándo salir y quién gana. Por ejemplo, si eliges `1` y la computadora devuelve `3`, la lógica reconoce la combinación piedra contra tijera como victoria del jugador.
+
+El marcador empieza en cero para cada lado. Quien gana una ronda suma un punto. Un empate conserva el marcador, y al salir se muestra el total de la partida.
+
+Se comprobó la comparación de las nueve combinaciones posibles, el rechazo de opciones inválidas, el marcador después de una victoria, un empate y una derrota, y la salida con `0`.
